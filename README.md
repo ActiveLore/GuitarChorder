@@ -24,3 +24,5 @@ Requirements:
 - SWS extension, if possible. https://standingwaterstudios.com/
 
 Should work on Window, Linux, and (perhaps) Mac. Mac has not been tested.
+
+Reaper forum discussion: https://forum.cockos.com/showthread.php?t=310229
