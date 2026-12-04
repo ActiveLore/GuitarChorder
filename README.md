@@ -11,7 +11,7 @@ It is possible to choose a few attacks, from strumming, to fingerpicking styles.
 
 The Python file: 
 
-https://raw.githubusercontent.com/flaneurette/GuitarChorder/refs/heads/master/GuitarChorder.py
+https://raw.githubusercontent.com/activelore/GuitarChorder/refs/heads/master/GuitarChorder.py
 
 Can be added by right clicking in the MIDI editor menu > customize toolbar > add > new action > load reascript > select it > select/close. 
 

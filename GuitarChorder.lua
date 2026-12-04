@@ -1,5 +1,5 @@
 -- @description GuitarChorder
--- @author Flaneurette
+-- @author Activelore
 -- @version 2.1 (Lua port)
 -- @changelog Ported from Python (Tkinter) to Lua (gfx GUI)
 -- @provides

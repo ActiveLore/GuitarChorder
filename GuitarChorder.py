@@ -1,5 +1,5 @@
 # @description GuitarChorder
-# @author Flaneurette
+# @author Activelore
 # @version 2.1 (refactored)
 # @changelog de-duplicated per-letter GUI/logic code
 # @provides
